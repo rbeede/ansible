@@ -17,9 +17,9 @@ useful_tools_headless:
   - python3-venv
   - resolvconf
   - ripgrep
-  - screen
   - slowhttptest
   - sysstat
+  - tmux
   - vim
   - wireguard
   - xsel
